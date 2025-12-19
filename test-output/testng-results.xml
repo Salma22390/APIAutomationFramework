@@ -1,0 +1,87 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="0" total="10" passed="10" failed="0" skipped="0">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2025-12-20T00:29:39 IST" name="Suite" finished-at="2025-12-20T00:29:57 IST" duration-ms="18560">
+    <groups>
+    </groups>
+    <test started-at="2025-12-20T00:29:39 IST" name="Test" finished-at="2025-12-20T00:29:57 IST" duration-ms="18560">
+      <class name="api.test.TC_BookingTests">
+        <test-method is-config="true" signature="setup()[pri:0, instance:api.test.TC_BookingTests@1a75e76a]" started-at="2025-12-20T00:29:39 IST" name="setup" finished-at="2025-12-20T00:29:39 IST" duration-ms="233" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setup -->
+        <test-method is-config="true" signature="setupAuth()[pri:0, instance:api.test.TC_BookingTests@1a75e76a]" started-at="2025-12-20T00:29:39 IST" name="setupAuth" finished-at="2025-12-20T00:29:41 IST" duration-ms="2432" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setupAuth -->
+        <test-method signature="createBookingTest(api.payload.BookingPayload)[pri:1, instance:api.test.TC_BookingTests@1a75e76a]" started-at="2025-12-20T00:29:42 IST" name="createBookingTest" data-provider="bookingData" finished-at="2025-12-20T00:29:43 IST" duration-ms="1288" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[api.payload.BookingPayload@26e0d39c]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- createBookingTest -->
+        <test-method signature="createBookingTest(api.payload.BookingPayload)[pri:1, instance:api.test.TC_BookingTests@1a75e76a]" started-at="2025-12-20T00:29:43 IST" name="createBookingTest" data-provider="bookingData" finished-at="2025-12-20T00:29:44 IST" duration-ms="1162" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[api.payload.BookingPayload@52abed9d]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- createBookingTest -->
+        <test-method signature="getBookingById()[pri:2, instance:api.test.TC_BookingTests@1a75e76a]" started-at="2025-12-20T00:29:44 IST" name="getBookingById" finished-at="2025-12-20T00:29:45 IST" depends-on-methods="api.test.TC_BookingTests.createBookingTest" duration-ms="1231" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- getBookingById -->
+        <test-method signature="getAllBookings()[pri:3, instance:api.test.TC_BookingTests@1a75e76a]" started-at="2025-12-20T00:29:45 IST" name="getAllBookings" finished-at="2025-12-20T00:29:47 IST" duration-ms="1788" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- getAllBookings -->
+        <test-method signature="getBookingByName()[pri:4, instance:api.test.TC_BookingTests@1a75e76a]" started-at="2025-12-20T00:29:47 IST" name="getBookingByName" finished-at="2025-12-20T00:29:49 IST" depends-on-methods="api.test.TC_BookingTests.createBookingTest" duration-ms="1760" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- getBookingByName -->
+        <test-method signature="updateBooking()[pri:5, instance:api.test.TC_BookingTests@1a75e76a]" started-at="2025-12-20T00:29:49 IST" name="updateBooking" finished-at="2025-12-20T00:29:51 IST" depends-on-methods="api.test.TC_BookingTests.createBookingTest" duration-ms="2458" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- updateBooking -->
+        <test-method signature="partialUpdateBooking()[pri:6, instance:api.test.TC_BookingTests@1a75e76a]" started-at="2025-12-20T00:29:51 IST" name="partialUpdateBooking" finished-at="2025-12-20T00:29:54 IST" depends-on-methods="api.test.TC_BookingTests.updateBooking" duration-ms="2412" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- partialUpdateBooking -->
+        <test-method signature="deleteBooking()[pri:7, instance:api.test.TC_BookingTests@1a75e76a]" started-at="2025-12-20T00:29:54 IST" name="deleteBooking" finished-at="2025-12-20T00:29:55 IST" duration-ms="1160" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- deleteBooking -->
+      </class> <!-- api.test.TC_BookingTests -->
+      <class name="api.test.TC_HealthCheckTest">
+        <test-method signature="healthCheckTest()[pri:8, instance:api.test.TC_HealthCheckTest@402c4085]" started-at="2025-12-20T00:29:56 IST" name="healthCheckTest" finished-at="2025-12-20T00:29:57 IST" duration-ms="1230" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- healthCheckTest -->
+        <test-method is-config="true" signature="setup()[pri:0, instance:api.test.TC_HealthCheckTest@402c4085]" started-at="2025-12-20T00:29:56 IST" name="setup" finished-at="2025-12-20T00:29:56 IST" duration-ms="0" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setup -->
+      </class> <!-- api.test.TC_HealthCheckTest -->
+      <class name="api.test.TC_AuthTest">
+        <test-method signature="generateAuthToken()[pri:0, instance:api.test.TC_AuthTest@57a78e3]" started-at="2025-12-20T00:29:55 IST" name="generateAuthToken" finished-at="2025-12-20T00:29:56 IST" duration-ms="1174" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- generateAuthToken -->
+        <test-method is-config="true" signature="setup()[pri:0, instance:api.test.TC_AuthTest@57a78e3]" started-at="2025-12-20T00:29:55 IST" name="setup" finished-at="2025-12-20T00:29:55 IST" duration-ms="0" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setup -->
+      </class> <!-- api.test.TC_AuthTest -->
+    </test> <!-- Test -->
+  </suite> <!-- Suite -->
+</testng-results>
